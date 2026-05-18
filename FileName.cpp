@@ -4,7 +4,7 @@ double FtoC(double temp_f);
 int main()
 {
 	double c, f;
-	f = 99.0;
+	f = 100.0;
 	c = FtoC(f);
 	printf("화씨온도 %lf은 섭씨온도 %lf에 해당한다. \n", f, c);
 	return 0;
